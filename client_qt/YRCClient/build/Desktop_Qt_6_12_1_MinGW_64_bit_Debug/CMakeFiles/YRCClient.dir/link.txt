@@ -1,0 +1,3 @@
+D:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\YRCClient.dir/objects.a
+D:\Qt\Tools\mingw1510_64\bin\ar.exe qc CMakeFiles\YRCClient.dir/objects.a @CMakeFiles\YRCClient.dir\objects1.rsp
+D:\Qt\Tools\mingw1510_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\YRCClient.dir/objects.a -Wl,--no-whole-archive -o YRCClient.exe -Wl,--out-implib,libYRCClient.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\YRCClient.dir\linkLibs.rsp

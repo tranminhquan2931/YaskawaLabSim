@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "YRCClient",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "YRCClient::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-YRCClient-Debug-6baed39d204cdd7a4f9c.json",
+					"name" : "YRCClient",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "YRCClient_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-YRCClient_autogen-Debug-5f6873a187114240077b.json",
+					"name" : "YRCClient_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "YRCClient_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-YRCClient_autogen_timestamp_deps-Debug-64ff29755d4f29f69c3f.json",
+					"name" : "YRCClient_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/LabSim/YaskawaLabSim/client_qt/YRCClient/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug",
+		"source" : "D:/LabSim/YaskawaLabSim/client_qt/YRCClient"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
